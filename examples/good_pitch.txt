@@ -1,0 +1,123 @@
+PITCH DECK - TechFlow AI
+
+=== SLIDE 1: PROBLEM ===
+70% der Unternehmen scheitern an ineffizienter Prozessautomatisierung.
+- Manuelle Workflows kosten durchschnittlich 30% der Arbeitszeit
+- Legacy-Systeme sind nicht integrierbar
+- Fehlende AI-Expertise in kleinen und mittelständischen Unternehmen
+- Markt: 500.000+ Unternehmen in DACH betroffen
+
+=== SLIDE 2: SOLUTION ===
+TechFlow AI - Die No-Code AI-Automatisierungsplattform für KMUs
+
+Kernfeatures:
+- Drag & Drop Workflow Builder mit AI-Integration
+- Pre-built AI-Modelle für typische Business-Prozesse
+- Nahtlose Integration in bestehende Tools (Zapier, Slack, Salesforce)
+- Automatische Datenanalyse und Reporting
+
+"In 5 Minuten zum ersten automatisierten AI-Workflow"
+
+=== SLIDE 3: MARKET OPPORTUNITY ===
+TAM: €50 Mrd (Global Process Automation Market)
+SAM: €8 Mrd (DACH KMU AI-Tools)
+SOM: €800 Mio (Realistisch erreichbar in 5 Jahren)
+
+Wachstum: 35% CAGR im AI-Automation Markt
+Target: 50.000+ KMUs mit 10-500 Mitarbeitern
+
+=== SLIDE 4: BUSINESS MODEL ===
+SaaS Subscription Model:
+
+Starter: €99/Monat (bis 5 Workflows)
+Professional: €299/Monat (bis 25 Workflows)
+Enterprise: €999/Monat (Unlimited + Premium Support)
+
+Unit Economics:
+- CAC: €450
+- LTV: €4.800
+- LTV/CAC Ratio: 10.7
+- Payback Period: 4 Monate
+- Gross Margin: 85%
+
+=== SLIDE 5: TRACTION & METRICS ===
+Aktueller Status (Q4 2025):
+- 450 zahlende Kunden
+- €45k MRR (Monthly Recurring Revenue)
+- 25% MoM Wachstum über letzte 6 Monate
+- Net Revenue Retention: 125%
+- Churn Rate: 3%
+- NPS Score: 72
+
+Pipeline: €180k in Verhandlung mit Enterprise Kunden
+
+=== SLIDE 6: TEAM ===
+Founders:
+- Sarah Miller (CEO) - Ex-McKinsey, 8 Jahre Tech Consulting
+- Dr. Michael Chen (CTO) - PhD AI, ex-Google AI Research
+- Lisa Weber (COO) - Ex-Salesforce, 6 Jahre SaaS Operations
+
+Advisory Board:
+- Prof. Dr. Schmidt (TU München, AI Professor)
+- Thomas Bauer (Serial Entrepreneur, 3 Exits)
+
+Team: 12 Mitarbeiter (4 Engineers, 3 Sales, 3 Customer Success, 2 Marketing)
+
+=== SLIDE 7: COMPETITION & USP ===
+Competitors:
+- Zapier (No AI Focus, technisch komplexer)
+- UiPath (Enterprise-only, zu teuer für KMU)
+- Make.com (Limitierte AI-Capabilities)
+
+Unser USP:
+✓ Speziell für KMU designed
+✓ Pre-trained AI Models out-of-the-box
+✓ Deutscher Support & GDPR Compliance
+✓ 10x schnellere Setup-Time
+
+Defensibility: Proprietary AI-Models, Kundendaten, Netzwerkeffekte
+
+=== SLIDE 8: FINANCIALS ===
+Historisch:
+2024: €120k ARR, €200k Funding (Angels)
+2025: €540k ARR (projected)
+
+Projection:
+2026: €2.5M ARR
+2027: €8M ARR
+2028: €20M ARR
+
+Path to Profitability: Q2 2027 (bei €10M ARR)
+
+Burn Rate: €80k/Monat
+Runway: 18 Monate (with current funding)
+
+=== SLIDE 9: FUNDING ASK ===
+Raising: €2M Seed Round
+
+Use of Funds:
+- 40% Product Development (AI Models, Integrations)
+- 35% Sales & Marketing (outbound, content marketing)
+- 15% Customer Success Team
+- 10% Operations & Infrastructure
+
+Milestones (18 Monate):
+✓ 2,000 paying customers
+✓ €200k MRR
+✓ 3 Enterprise partnerships
+✓ Series A ready
+
+=== SLIDE 10: CONTACT & NEXT STEPS ===
+Let's talk about revolutionizing business automation together!
+
+Sarah Miller, CEO
+sarah@techflow-ai.com
++49 151 123456789
+
+Website: www.techflow-ai.com
+Demo: demo.techflow-ai.com
+
+Next Steps:
+1. Product Demo & Deep Dive
+2. Customer References Call
+3. Due Diligence & Term Sheet
